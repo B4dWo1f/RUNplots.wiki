@@ -1,4 +1,5 @@
-Welcome!
+In this wiki I explain the technical details, assumptions and possibilities of our WRF setup.
+
 
 I've structured the code in the following way:
 
